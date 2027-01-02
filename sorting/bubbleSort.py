@@ -6,7 +6,9 @@ def bubbleSort(bc):
         for j in range(0,n-i-1):
             if bc[j]>bc[j+1]:
                 bc[j],bc[j+1]=bc[j+1],bc[j]
+            
     return bc
+    
 
 t=bubbleSort(k)
 print(t)
